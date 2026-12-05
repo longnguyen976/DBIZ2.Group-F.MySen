@@ -90,7 +90,8 @@ One sequence diagram per core use case, at analysis level: the lifelines are the
 | UC-02 Purchase E-Ticket & Pay | [SD-UC-02](SD-UC-02.md) | Core flow (Owner: Nguyệt Minh) |
 | UC-04 Scan Checkpoint QR & Gamification | [SD-UC-04](SD-UC-04.md) | Core flow (Owner: Long) |
 | UC-05 Redeem Points for Voucher & Rewards | [SD-UC-05](SD-UC-05.md) | Core flow (Owner: Bảo Ngân) |
-| UC-03, UC-06 to UC-09 | (optional / covered by activity diagrams) | Documented in [activity-index](../activity/activity-index.md) |
+| UC-03 Interactive Map & Navigation | [SD-UC-03](SD-UC-03.md) | Core flow (Owner: Phúc An) |
+| UC-06 to UC-09 | (optional / covered by activity diagrams) | Documented in [activity-index](../activity/activity-index.md) |
 
 ## Change log
 
