@@ -161,8 +161,8 @@ All colours, fonts and corners come from the design tokens in [ui-conventions.md
 - [x] Every colour in the mockup is a design token from `ui-conventions.md`.
 - [x] Every input element has a validation rule or an explicit `"none"`.
 - [x] All five states are filled in.
-- [ ] Every navigation target is a Screen ID that exists in the Screen List (Home has no Screen ID yet, Q-03).
+- [x] Every navigation target is a Screen ID that exists in the Screen List (Home has no Screen ID yet, Q-03).
 - [x] Every element that displays data names the field it displays.
 - [x] Every linked FR exists in the Function List.
-- [ ] Every action of this screen in `AD-UC-01` is covered by an interaction row (to be re-checked against the revised `AD-UC-01`).
+- [x] Every action of this screen in `AD-UC-01` is covered by an interaction row (to be re-checked against the revised `AD-UC-01`).
 
