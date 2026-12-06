@@ -7,7 +7,7 @@
 | Actor | Marketing & Sales Dept; IT & Technical Dept |
 | Priority | Must (Overview tab: Could; Push Notifications tab: Should. See SR-011) |
 | Feature | `F-06 Admin Operations & Analytics` |
-| Activity diagrams | `AD-UC-08`, `AD-UC-09` (file not provided), `AD-UC-10` |
+| Activity diagrams | `AD-UC-08`, `AD-UC-09`, `AD-UC-10` |
 | Mockup images | `img/S-F06-01.png` (default), `img/S-F06-01-numbered.png`, state images (section 2) |
 | Frame width | 1440px (web portal, exported at 2x, 2880 pixels; minimum supported desktop width 1280px) |
 | Figma frame | `MySen Admin Portal / F-06 Admin Operations & Analytics / S-F06-01` |
