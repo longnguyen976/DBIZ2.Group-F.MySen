@@ -12,7 +12,7 @@
 | **Version** | v1.1 |
 | **Inputs Used** | [W1 Function List](../function-list/w1-function-list.md), [SD-UC-02](../use-case/SD-UC-02.md) (v1.1, `SEQ-UC02-E`), [W0 Scope](../function-list/w0-scope.md), [Context Diagram](../context/context-diagram.md) |
 | **FRs** | FR-02-05, FR-02-06, FR-02-07 |
-| **Screens** | Gate scanner UI (ID TBD); `S-F06-01` |
+| **Screens** | Gate scanner UI; `S-F06-01` |
 
 ---
 
