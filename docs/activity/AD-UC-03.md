@@ -162,15 +162,8 @@ Example values (Ferris Wheel, wait 25 min) are illustrative; replace with the re
 | Attraction | Open, Closed (read in `d2`, `d4`; written by Staff in `s13`) | \[NEEDS CLARIFICATION: add states from other diagrams, if any\] |
 | Location permission | Granted, Denied (guards of `d1`) | Granted, Denied |
 
-## 5\. Screens touched
 
-Leave empty in Lesson 7\. Fill in Lesson 8 from the Screen List.
-
-| Actor action | Screen ID |
-| :---- | :---- |
-|  |  |
-
-## 6\. Open questions
+## 5\. Open questions
 
 | \# | Question | Blocking? | Default applied |
 | :---- | :---- | :---- | :---- |
@@ -185,7 +178,7 @@ Leave empty in Lesson 7\. Fill in Lesson 8 from the Screen List.
 | 9 | \[NEEDS CLARIFICATION: FR-03-03 says "matching attractions and available details". Does that include wait time and walking time, as sequence step 20 shows?\] | No | Yes, traced to FR-03-03. |
 | 10 | \[NEEDS CLARIFICATION: after "currently closed" or an error, can the visitor search again?\] | No | The activity ends; a new search is a new run of the use case. |
 
-## 7\. Verification log
+## 6\. Verification log
 
 | Check | Result | By | Date |
 | :---- | :---- | :---- | :---- |
