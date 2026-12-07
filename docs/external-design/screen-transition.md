@@ -50,13 +50,17 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  entry(["Entry: Opens App"])
+  entry(["Entry: Opens Partner Portal"])
   S00_01["S-F00-01<br>Sign In"]
-  S05_02["S-F05-02<br>Partner Rental & Booking"]
+  S05_02_list["S-F05-02<br>Partner Portal<br>(Spaces & My Requests)"]
+  S05_02_form["S-F05-02<br>Submit Rental /<br>Performance Request Form"]
 
   entry --> S00_01
-  S00_01 -->|"[signed in as Partner]"| S05_02
-  S05_02 -->|"confirms Log Out"| S00_01
+  S00_01 -->|"[signed in as Partner / Artist]"| S05_02_list
+  S05_02_list -->|"clicks Create Request"| S05_02_form
+  S05_02_form -->|"back / cancel"| S05_02_list
+  S05_02_form -->|"[request submitted]"| S05_02_list
+  S05_02_list -->|"confirms Log Out"| S00_01
 ```
 
 ---
@@ -67,11 +71,17 @@ flowchart LR
 flowchart LR
   entry(["Entry: Opens Admin Portal"])
   S00_01["S-F00-01<br>Sign In"]
-  S06_01["S-F06-01<br>Admin Dashboard"]
+  S06_01_dash["S-F06-01<br>Overview & Analytics"]
+  S06_01_camp["S-F06-01<br>Campaigns & Push"]
+  S06_01_ops["S-F06-01<br>Ticket, Gate & POI Ops"]
+  S06_01_roles["S-F06-01<br>Staff Roles & Approvals"]
 
   entry --> S00_01
-  S00_01 -->|"[signed in as Staff/Admin]"| S06_01
-  S06_01 -->|"confirms Log Out"| S00_01
+  S00_01 -->|"[signed in as Staff / Admin]"| S06_01_dash
+  S06_01_dash <-->|"switches tabs"| S06_01_camp
+  S06_01_dash <-->|"switches tabs"| S06_01_ops
+  S06_01_dash <-->|"switches tabs"| S06_01_roles
+  S06_01_dash -->|"confirms Log Out"| S00_01
 ```
 
 ---
@@ -80,7 +90,7 @@ flowchart LR
 
 | Source Screen | Trigger / User Action | Target Screen |
 |---|---|---|
-| `S-F00-01` | Sign in succeeds (Role-based) | `S-F04-03` (Visitor) / `S-F06-01` (Staff) |
+| `S-F00-01` | Sign in succeeds (Role-based) | `S-F04-03` (Visitor) / `S-F05-02` (Partner) / `S-F06-01` (Staff & Admin) |
 | `S-F04-03` | Taps Tickets tab | `S-F02-01` (E-Ticket Catalogue) |
 | `S-F02-01` | Selects ticket quantity & taps Continue | `S-F02-02` (E-Ticket Checkout) |
 | `S-F02-02` | Verified payment success | `S-F02-03` (Ticket Wallet) |
@@ -88,5 +98,8 @@ flowchart LR
 | `S-F04-01` | Scans valid checkpoint QR | `S-F04-02` (Storybook Reader) |
 | `S-F04-03` | Taps "Redeem Coins" | `S-F04-04` (Voucher Exchange) |
 | `S-F04-03` | Taps "Open Park Map" | `S-F03-01` (Interactive 2.5D Map) |
-| `S-F04-03` | Taps Social Gallery tab | `S-F05-01` (Social Feed) |
-| `S-F00-01` | Sign in as Partner | `S-F05-02` (Partner Rental & Booking) |
+| `S-F04-03` | Taps Social Gallery tab | `S-F05-01` (Social Gallery) |
+| `S-F05-02` (List View) | Clicks "Create Request" (Space Rental / Performance) | `S-F05-02` (Request Submission Form) |
+| `S-F05-02` (Form View) | Submits form or clicks Back/Cancel | `S-F05-02` (List View — updated status) |
+| `S-F06-01` (Dashboard) | Switches workspace tabs (Campaigns / Ops / Roles) | `S-F06-01` (Target Management Tab) |
+| `S-F01-01` / `S-F05-02` / `S-F06-01` | Confirms Log Out | `S-F00-01` (Sign In) |
